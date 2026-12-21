@@ -1,0 +1,9 @@
+{
+    "version":  "3.0.3",
+    "tagName":  "v3.0.3",
+    "downloadUrl":  "https://github.com/hasankayavega-eng/VegaPosOnlineSync-Releases/releases/download/v3.0.3/VegaPosOnlineSync_Setup.exe",
+    "sha256":  "84f7da88f22193102154cf4636fd547a92af341adc4ea13ad558aa522d26cce9",
+    "fileSize":  5681669,
+    "publishedAt":  "2026-12-21T10:49:32Z",
+    "releaseNotes":  "• GitHub Otomatik Güncelleme Altyapısı (v3.0.3): Arka plan servisi (VegaPosOnlineSync) ve Yönetim Paneli (VegaPosConfig) artık yeni bir sürüm yayınlandığında doğrudan GitHub üzerinden SHA-256 doğrulamalı kurulum paketini indirip appsettings.json ayarlarını koruyarak kendi kendini otomatik günceller.\n• Yönetim Paneli Üst Bar \u0026 Ayarlar: Üst barda canlı sürüm/güncelleme rozeti ve Ayarlar sekmesinde otomatik güncelleme kontrolü eklendi.\n• Reyon Stok Çıkış Raporu Tekil Kasa Fiş Sayısı Düzeltmesi (v3.0.2 dahil): Şube ve reyon tekil fiş sayıları doğrudan canlı [POS_DB]..BELGE tablosundan COUNT(DISTINCT Belge_Id) ile hesaplanır."
+}
