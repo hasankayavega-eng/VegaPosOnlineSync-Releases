@@ -1,9 +1,9 @@
 {
-    "version":  "3.0.3",
-    "tagName":  "v3.0.3",
-    "downloadUrl":  "https://github.com/hasankayavega-eng/VegaPosOnlineSync-Releases/releases/download/v3.0.3/VegaPosOnlineSync_Setup.exe",
-    "sha256":  "84f7da88f22193102154cf4636fd547a92af341adc4ea13ad558aa522d26cce9",
-    "fileSize":  5681669,
-    "publishedAt":  "2026-12-21T10:49:32Z",
-    "releaseNotes":  "• GitHub Otomatik Güncelleme Altyapısı (v3.0.3): Arka plan servisi (VegaPosOnlineSync) ve Yönetim Paneli (VegaPosConfig) artık yeni bir sürüm yayınlandığında doğrudan GitHub üzerinden SHA-256 doğrulamalı kurulum paketini indirip appsettings.json ayarlarını koruyarak kendi kendini otomatik günceller.\n• Yönetim Paneli Üst Bar \u0026 Ayarlar: Üst barda canlı sürüm/güncelleme rozeti ve Ayarlar sekmesinde otomatik güncelleme kontrolü eklendi.\n• Reyon Stok Çıkış Raporu Tekil Kasa Fiş Sayısı Düzeltmesi (v3.0.2 dahil): Şube ve reyon tekil fiş sayıları doğrudan canlı [POS_DB]..BELGE tablosundan COUNT(DISTINCT Belge_Id) ile hesaplanır."
+    "version":  "3.1.0",
+    "tagName":  "v3.1.0",
+    "downloadUrl":  "https://github.com/hasankayavega-eng/VegaPosOnlineSync-Releases/releases/download/v3.1.0/VegaPosOnlineSync_Setup.exe",
+    "sha256":  "e6f074453d63edef6253fe6d8827cfefdef3ea8c60c6431c4532992210125ae5",
+    "fileSize":  5786587,
+    "publishedAt":  "2026-12-22T18:08:45Z",
+    "releaseNotes":  "• Yeni Nesil Idempotent Mühür Tablosu (dbo.VEGAPOS_SYNC_LEDGER + UNIQUE INDEX) \u0026 Self-Healing Mimarisi (v3.1.0): Mevcut Vega ERP tablolarını, VB6 araçlarını ve [dbo].[OnlineEntegre] yapısını hiç bozmadan; tekil fiş/fatura/iade/tahsilat ve gece peşin icmal (101) aktarımlarına veritabanı çekirdeğinde mükerrer kaydı %100 engelleyen mühürleme ve Vega\u0027dan elle silinen evrakları otomatik algılayan kendi kendini iyileştirme (Self-Healing) eklendi.\n• Mağaza/Gün sp_getapplock Eşzamanlı Kilit \u0026 Stateless [dbo].[usp_VegaPos_SyncStoreDay]: Servis, Yönetim Paneli ve SQL prosedürleri ortak transaction kilidiyle yarış durumuna karşı korundu; #Temp + ROW_NUMBER() Belge_Id 1x tekilleştirmeli + tek geçiş OUTER APPLY Odeme okumalı modern prosedür eklendi.\n• Dip İskonto (DISCOUNTTOTAL) \u0026 0.01 TL KDV Matrah Dengelemesi: Kasadan gelen dip iskontolar kalemlere ağırlıklı oransal dağıtılır; GİB E-Arşiv / E-Fatura Schematron uyumu için kalem matrahları kuruşuna kadar dengelenir.\n• Kapsamlı AR-GE Kararlılık, Muhasebe ve Güvenlik İyileştirmeleri (v3.0.4 dahil): Açık hesap/yemek kartı ödeme ayrımı, izole Rollback, çevrimdışı lisans/WMI koruması, Web portal güvenliği, Reyon \u0026 DALDA CİRO rapor doğruluğu ve WinForms GDI/ACL iyileştirmeleri tamamlandı."
 }
