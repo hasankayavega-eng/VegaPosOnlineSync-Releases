@@ -1,9 +1,9 @@
 {
-    "version":  "3.1.1",
-    "tagName":  "v3.1.1",
-    "downloadUrl":  "https://github.com/hasankayavega-eng/VegaPosOnlineSync-Releases/releases/download/v3.1.1/VegaPosOnlineSync_Setup.exe",
-    "sha256":  "011fb69b412b3b93fa5d1a144d3a3804682b66bf13a9bd7ece376837869621d3",
-    "fileSize":  5797592,
-    "publishedAt":  "2026-12-22T18:54:48Z",
-    "releaseNotes":  "• VEGADB -\u003e VEGABOS_YENI Otomatik Keşif \u0026 2x / 30sn Timeout Çözümü (v3.1.1): POS Veritabanı alanında \u0027VEGADB\u0027 seçili olsa bile TBLKASAONLINE_ICMAL görünümünün arkasındaki gerçek POS veritabanı (VEGABOS_YENI..BELGE) otomatik keşfedilerek hem 14 alt sorgulu 30 sn SQL Execution Timeout hatası hem de 2x mükerrer satır aktarımı kesin olarak giderildi.\n• Toplu \u0027🔧 Farklıları Onar\u0027 ~20 Kat Hızlandırma: TBLSTOKHAREKETLERI ve TBLCARIHAREKETLERI NVARCHAR(6) IZAHAT indeks araması, tek geçişli toplu PLU önbelleği, set-tabanlı TBLSTOKHAREKETLERI + TBLDEPOENVANTER yazımı, 300 sn komut süresi, canlı ilerleme göstergesi ve satır bazlı hata izolasyonu eklendi.\n• Yeni Nesil Idempotent Mühür (dbo.VEGAPOS_SYNC_LEDGER + UNIQUE INDEX) \u0026 Self-Healing Mimarisi (v3.1.0 dahil): Mağaza/gün sp_getapplock kilidi, stateless [dbo].[usp_VegaPos_SyncStoreDay] ve dip iskonto / 0.01 TL KDV matrah dengelemesi aktif."
+    "version":  "3.1.2",
+    "tagName":  "v3.1.2",
+    "downloadUrl":  "https://github.com/hasankayavega-eng/VegaPosOnlineSync-Releases/releases/download/v3.1.2/VegaPosOnlineSync_Setup.exe",
+    "sha256":  "b67a7e55004801cb900c59f2b1b75b5ab46ea224202635cc5a1b6ff780b02e9e",
+    "fileSize":  5814446,
+    "publishedAt":  "2026-12-25T18:53:23Z",
+    "releaseNotes":  "• Çok Şubeli Kasa -\u003e Şube Eşleştirmesi (SICILNO Önceliği - v3.1.2): Her şubede Kasa_No = 1, 2 bulunan ENPOS vb. çok şubeli sistemlerde diğer şubelerin fişlerinin ilk sıradaki şubeye (örn. Konacık) kayması giderildi; önce yazarkasa mali sicil numarasına (K.SICILNO = B.Sicil_No), ardından SERVER_CASHREGISTER/SERVER_AFFILIATE ve KASANO\u0027ya öncelik verildi.\n• Şube / Vega Depo Takma Ad Köprüsü (Örn: GÜNDOĞAN \u003c-\u003e MERKEZ): TBLPOSKASATANIM.OZELKOD1 şube adı ile Vega TBLDEPOLAR depo kodu farklı adlandırıldığında kişi ve fiş sayılarının doğru Vega deposuna eşleşmesi sağlandı.\n• Gün Sonu (Z Raporu) Kişi/Fiş Mutabakatı \u0026 Tam Gün BELGETARIH Kuralı: POS BELGE tablosundaki ZRP, XRP, GPS/UIF (İade Gider Pusulası) ve TAH kayıtları tekil müşteri/kişi sayısından hariç tutuldu; tam gün (00:00-23:59) sorgularında gece yarısı sonrası kapanan fişlerin elenmemesi için doğrudan BELGETARIH esas alındı ve manuel Vega e-Fatura/e-Arşiv belgelerindeki ALTNOT kısıtı kaldırıldı."
 }
